@@ -1,0 +1,1 @@
+PASS PC-5485 (fixed): 32 complete runs verified (23 primary matched-BC + 9 bc_y ablation), chain SEMs + E_kin/E_pot + charge + singlet P_d(r) verified, 10/10 U=0 exact checks (max_py_diff=3.997e-15), 15 primary + 6 ablation Welch CI comparisons verified, tamper_tests: 8/8 rejected
